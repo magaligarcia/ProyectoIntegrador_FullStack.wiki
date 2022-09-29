@@ -20,4 +20,8 @@
 - Desarrollamos y finalizamos mapa de sitio
 - Historias de usuarios y tareas ya colocadas en el backlog
 
+![Mapa de sitio](https://user-images.githubusercontent.com/60717025/193009014-7b801e51-973f-4894-bc08-85651a4c30f0.png)
+
+![Captura de pantalla 2022-09-27 154001](https://user-images.githubusercontent.com/60717025/193009540-232e1a8c-887c-42c4-a841-60f7504c134e.png)
+
 ### 1/10:
