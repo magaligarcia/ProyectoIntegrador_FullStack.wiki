@@ -24,4 +24,12 @@
 
 ![Captura de pantalla 2022-09-27 154001](https://user-images.githubusercontent.com/60717025/193009540-232e1a8c-887c-42c4-a841-60f7504c134e.png)
 
-### 1/10:
+### 2/10:
+- Finalizamos el documento IEEE-830 y lo cargamos en GitHub.
+- Marcamos como completas las historias de usuario anteriores y las cargamos de nuevo de una forma más clara y ordenada.
+- Cada participante del grupo elige con que historia de usuario se compromete y se la asigna a sí mismo.
+- Debatimos como se va a encarar el Sprint 1, se recomendaron herramientas y sitios que pueden ser útiles para el desarrollo.
+- Compartimos algunos fragmentos de código que desarrollamos para el sitio, nos pusimos de acuerdo con la paleta de color a utilizar.
+- Coordinamos fecha y hora de la próxima reunión.
+
+![2 - 10 2](https://user-images.githubusercontent.com/60717025/193480823-064b65c3-421e-4f63-bd16-f00303170668.png)
