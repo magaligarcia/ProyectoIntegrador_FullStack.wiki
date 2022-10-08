@@ -9,3 +9,10 @@
 ## DAILY SCRUM:
 
 ### 7/10:
+* Se mostraron avances en el desarrollo de secciones. Valeriya Lysikova creó y agrego la barra de navegación, mientras que Ignacio Rocha creó y presentó la sección de login.
+* Optimizamos el flujo de trabajo proponiendo que cada integrante presente un esquema del desarrollo de su issue.
+* Debatimos para entender mejor los requerimientos del sprint y coordinamos la continuación del proyecto.
+* Se acordó la próxima reunión el día martes 11 de octubre para compartir avances y dudas que surjan.
+
+![7-10 2](https://user-images.githubusercontent.com/60717025/194723529-db21808f-0960-4e32-bb5c-8b3bef843eee.png)
+
