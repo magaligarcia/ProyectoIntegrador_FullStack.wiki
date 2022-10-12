@@ -16,3 +16,10 @@
 
 ![7-10 2](https://user-images.githubusercontent.com/60717025/194723529-db21808f-0960-4e32-bb5c-8b3bef843eee.png)
 
+### 11/10:
+* Compartimos avances en nuestros issues asignados.
+* Se aclararon dudas sobre el uso de las ramas en git.
+* Se debatieron cuestiones sobre el sprint actual.
+* Se acordó la próxima reunión para el día viernes 14 de octubre.
+
+![11-10](https://user-images.githubusercontent.com/60717025/195221652-aae1bef6-49e3-4300-8a9e-8f4eb3a0b6f2.png)
