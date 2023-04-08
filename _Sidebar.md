@@ -1,1 +1,0 @@
-En el Sprint 2 trabajamos dos integrantes: Martínez Luciano y Tabares Yanela.
